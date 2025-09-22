@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="18" passed="14" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-19T22:01:50 IST" name="Suite" finished-at="2025-09-19T22:15:40 IST" duration-ms="829588">
+    <groups>
+    </groups>
+    <test started-at="2025-09-19T22:01:50 IST" name="Test" finished-at="2025-09-19T22:15:40 IST" duration-ms="829588">
+      <class name="Tests.PIM_PageTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.PIM_PageTest@68e5eea7]" started-at="2025-09-19T22:01:51 IST" name="SetUp" finished-at="2025-09-19T22:02:24 IST" duration-ms="32540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="add_details()[pri:0, instance:Tests.PIM_PageTest@68e5eea7]" started-at="2025-09-19T22:02:24 IST" name="add_details" finished-at="2025-09-19T22:03:05 IST" duration-ms="40798" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: (//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[4]' (tried for 20 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: (//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[4]' (tried for 20 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at Utility.SeleniumUtils.seleniumclick(SeleniumUtils.java:98)
+at Pages.PIM_Page.selectSubUnitTab(PIM_Page.java:81)
+at Tests.PIM_PageTest.add_details(PIM_PageTest.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[4]"}
+  (Session info: chrome=140.0.7339.128)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d2508f82c5080086179466cf672fd7fa, findElement {using=xpath, value=(//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[4]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49747}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49747/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d2508f82c5080086179466cf672fd7fa
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy17.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 29 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_details -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.PIM_PageTest@68e5eea7]" started-at="2025-09-19T22:03:05 IST" name="teardown" finished-at="2025-09-19T22:03:08 IST" duration-ms="2751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Tests.PIM_PageTest -->
+      <class name="Tests.HomePageTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:08:39 IST" name="SetUp" finished-at="2025-09-19T22:08:58 IST" duration-ms="18621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:08:58 IST" name="setup" finished-at="2025-09-19T22:09:25 IST" duration-ms="27405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="check_AdminTabIsDisplayed()[pri:1, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:09:25 IST" name="check_AdminTabIsDisplayed" finished-at="2025-09-19T22:09:35 IST" duration-ms="10090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_AdminTabIsDisplayed -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:09:35 IST" name="teardown" finished-at="2025-09-19T22:10:06 IST" duration-ms="30663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:10:06 IST" name="SetUp" finished-at="2025-09-19T22:10:33 IST" duration-ms="27510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:10:33 IST" name="setup" finished-at="2025-09-19T22:10:47 IST" duration-ms="13421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="check_PimTabIsDisplayed()[pri:2, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:10:47 IST" name="check_PimTabIsDisplayed" finished-at="2025-09-19T22:10:58 IST" duration-ms="11380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_PimTabIsDisplayed -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:10:58 IST" name="teardown" finished-at="2025-09-19T22:11:06 IST" duration-ms="7501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:11:06 IST" name="SetUp" finished-at="2025-09-19T22:11:20 IST" duration-ms="13977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:11:20 IST" name="setup" finished-at="2025-09-19T22:11:38 IST" duration-ms="17913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="check_TimeTabIsDisplayed()[pri:3, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:11:38 IST" name="check_TimeTabIsDisplayed" finished-at="2025-09-19T22:11:45 IST" duration-ms="7880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_TimeTabIsDisplayed -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.HomePageTest@76f2bbc1]" started-at="2025-09-19T22:11:45 IST" name="teardown" finished-at="2025-09-19T22:11:49 IST" duration-ms="3406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Tests.HomePageTest -->
+      <class name="Tests.LoginWithDiffData">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:03:09 IST" name="SetUp" finished-at="2025-09-19T22:03:47 IST" duration-ms="37979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:03:47 IST" name="setUp" finished-at="2025-09-19T22:04:16 IST" duration-ms="29155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="check_InValidLoginWithMultipleTestdata(java.lang.String,java.lang.String)[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:04:16 IST" name="check_InValidLoginWithMultipleTestdata" data-provider="getDataForInvalidLogin" finished-at="2025-09-19T22:04:34 IST" duration-ms="18435" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_InValidLoginWithMultipleTestdata -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:04:34 IST" name="TearDown" finished-at="2025-09-19T22:04:36 IST" duration-ms="1794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:04:36 IST" name="teardown" finished-at="2025-09-19T22:04:36 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:04:36 IST" name="SetUp" finished-at="2025-09-19T22:04:51 IST" duration-ms="14910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:04:51 IST" name="setUp" finished-at="2025-09-19T22:05:35 IST" duration-ms="44095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="check_InValidLoginWithMultipleTestdata(java.lang.String,java.lang.String)[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:05:35 IST" name="check_InValidLoginWithMultipleTestdata" data-provider="getDataForInvalidLogin" finished-at="2025-09-19T22:05:50 IST" duration-ms="15330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_InValidLoginWithMultipleTestdata -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:05:50 IST" name="TearDown" finished-at="2025-09-19T22:05:51 IST" duration-ms="938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:05:51 IST" name="teardown" finished-at="2025-09-19T22:05:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:05:51 IST" name="SetUp" finished-at="2025-09-19T22:06:04 IST" duration-ms="12829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:06:04 IST" name="setUp" finished-at="2025-09-19T22:06:25 IST" duration-ms="20963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="check_InValidLoginWithMultipleTestdata(java.lang.String,java.lang.String)[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:06:25 IST" name="check_InValidLoginWithMultipleTestdata" data-provider="getDataForInvalidLogin" finished-at="2025-09-19T22:06:44 IST" duration-ms="19325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin1234]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_InValidLoginWithMultipleTestdata -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:06:44 IST" name="TearDown" finished-at="2025-09-19T22:06:56 IST" duration-ms="11988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:06:56 IST" name="teardown" finished-at="2025-09-19T22:06:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:06:56 IST" name="SetUp" finished-at="2025-09-19T22:07:12 IST" duration-ms="15969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:07:12 IST" name="setUp" finished-at="2025-09-19T22:07:28 IST" duration-ms="16015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="check_InValidLoginWithMultipleTestdata(java.lang.String,java.lang.String)[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:07:28 IST" name="check_InValidLoginWithMultipleTestdata" data-provider="getDataForInvalidLogin" finished-at="2025-09-19T22:07:38 IST" duration-ms="10021" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin12345]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_InValidLoginWithMultipleTestdata -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:07:38 IST" name="TearDown" finished-at="2025-09-19T22:07:42 IST" duration-ms="3915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:07:42 IST" name="teardown" finished-at="2025-09-19T22:07:42 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:07:42 IST" name="SetUp" finished-at="2025-09-19T22:08:08 IST" duration-ms="25544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:08:08 IST" name="setUp" finished-at="2025-09-19T22:08:22 IST" duration-ms="13703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="check_InValidLoginWithMultipleTestdata(java.lang.String,java.lang.String)[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:08:22 IST" name="check_InValidLoginWithMultipleTestdata" data-provider="getDataForInvalidLogin" finished-at="2025-09-19T22:08:30 IST" duration-ms="8486" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin123456]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin1234567]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_InValidLoginWithMultipleTestdata -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:08:30 IST" name="TearDown" finished-at="2025-09-19T22:08:39 IST" duration-ms="8993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.LoginWithDiffData@757acd7b]" started-at="2025-09-19T22:08:39 IST" name="teardown" finished-at="2025-09-19T22:08:39 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Tests.LoginWithDiffData -->
+      <class name="Tests.Login_Test">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:11:49 IST" name="SetUp" finished-at="2025-09-19T22:12:10 IST" duration-ms="21033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="check_LogInPageTitle()[pri:1, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:10 IST" name="check_LogInPageTitle" finished-at="2025-09-19T22:12:10 IST" duration-ms="491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_LogInPageTitle -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:10 IST" name="TearDown" finished-at="2025-09-19T22:12:19 IST" duration-ms="8311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:19 IST" name="teardown" finished-at="2025-09-19T22:12:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:19 IST" name="SetUp" finished-at="2025-09-19T22:12:29 IST" duration-ms="10510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="check_ValidLogin()[pri:2, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:29 IST" name="check_ValidLogin" finished-at="2025-09-19T22:12:36 IST" duration-ms="7329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_ValidLogin -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:36 IST" name="TearDown" finished-at="2025-09-19T22:12:38 IST" duration-ms="1034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:38 IST" name="teardown" finished-at="2025-09-19T22:12:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:38 IST" name="SetUp" finished-at="2025-09-19T22:12:49 IST" duration-ms="11579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="check_ValidLogin_SoftAssert()[pri:4, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:49 IST" name="check_ValidLogin_SoftAssert" finished-at="2025-09-19T22:12:50 IST" duration-ms="1350" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Assertion Execute
+expected [false] but found [true],
+expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Assertion Execute
+expected [false] but found [true],
+expected [false] but found [true]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at Tests.Login_Test.check_ValidLogin_SoftAssert(Login_Test.java:79)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_ValidLogin_SoftAssert -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:51 IST" name="TearDown" finished-at="2025-09-19T22:12:51 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:51 IST" name="teardown" finished-at="2025-09-19T22:12:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:12:51 IST" name="SetUp" finished-at="2025-09-19T22:13:08 IST" duration-ms="16592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="check_ValidLogin_Excel()[pri:5, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:13:08 IST" name="check_ValidLogin_Excel" finished-at="2025-09-19T22:13:12 IST" duration-ms="3951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_ValidLogin_Excel -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:13:12 IST" name="TearDown" finished-at="2025-09-19T22:13:13 IST" duration-ms="1137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.Login_Test@68e965f5]" started-at="2025-09-19T22:13:13 IST" name="teardown" finished-at="2025-09-19T22:13:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Tests.Login_Test -->
+      <class name="Tests.LoginTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.LoginTest@f381794]" started-at="2025-09-19T22:14:48 IST" name="SetUp" finished-at="2025-09-19T22:15:06 IST" duration-ms="17574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.LoginTest@f381794]" started-at="2025-09-19T22:15:06 IST" name="setUp" finished-at="2025-09-19T22:15:26 IST" duration-ms="19947" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="check_ValidLogin()[pri:1, instance:Tests.LoginTest@f381794]" started-at="2025-09-19T22:15:26 IST" name="check_ValidLogin" finished-at="2025-09-19T22:15:33 IST" duration-ms="7714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_ValidLogin -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Tests.LoginTest@f381794]" started-at="2025-09-19T22:15:33 IST" name="TearDown" finished-at="2025-09-19T22:15:40 IST" duration-ms="6440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.LoginTest@f381794]" started-at="2025-09-19T22:15:40 IST" name="teardown" finished-at="2025-09-19T22:15:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Tests.LoginTest -->
+      <class name="Tests.AdminPageTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:13:13 IST" name="SetUp" finished-at="2025-09-19T22:13:28 IST" duration-ms="14843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:13:28 IST" name="setup" finished-at="2025-09-19T22:13:44 IST" duration-ms="15763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="check_JobTabIsDisplayed()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:13:44 IST" name="check_JobTabIsDisplayed" finished-at="2025-09-19T22:13:56 IST" duration-ms="12494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_JobTabIsDisplayed -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:13:56 IST" name="teardown" finished-at="2025-09-19T22:14:02 IST" duration-ms="5905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:14:02 IST" name="SetUp" finished-at="2025-09-19T22:14:17 IST" duration-ms="14791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:14:17 IST" name="setup" finished-at="2025-09-19T22:14:33 IST" duration-ms="15847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="check_UsermanagementTabIsDisplayed()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:14:33 IST" name="check_UsermanagementTabIsDisplayed" finished-at="2025-09-19T22:14:46 IST" duration-ms="12974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_UsermanagementTabIsDisplayed -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Tests.AdminPageTest@6c779568]" started-at="2025-09-19T22:14:46 IST" name="teardown" finished-at="2025-09-19T22:14:48 IST" duration-ms="2508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Tests.AdminPageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
